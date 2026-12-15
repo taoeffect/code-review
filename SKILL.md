@@ -153,6 +153,7 @@ description, and all user instructions to understand the intent of the changes.
 Review the diff thoroughly for:
 
 - **Highest priority**: any bugs, security issues, DRY violations, and improvements that can be made through code simplification
+- serious inefficiencies for which there's a faster solution that isn't overly complex
 - spelling or grammar mistakes in user-facing strings or log messages
 - poorly named identifiers like variables, selectors, functions/methods, types or classes
 
